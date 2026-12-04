@@ -1,0 +1,5 @@
+data-source/
+node_modules/
+*.tar.gz
+*.tar
+.sites-local/
