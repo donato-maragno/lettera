@@ -1,0 +1,68 @@
+{
+  "es": {
+    "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz",
+    "lastModified": "Fri, 30 Oct 2026 23:17:42 GMT",
+    "name": "Spanish",
+    "entries": 751565,
+    "sourceSha256": "b25cd18584e510c516e4c9afac42a87e5acfd6bc1a13ea96a94057899521a427",
+    "license": "CC BY-SA 4.0",
+    "definitionLanguage": "en",
+    "source": "https://kaikki.org/dictionary/Spanish/",
+    "modifications": "Single words of at most 32 letters; senses combined, whitespace normalized, definitions limited to 4000 characters."
+  },
+  "de": {
+    "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz",
+    "lastModified": "Fri, 30 Oct 2026 23:14:06 GMT",
+    "name": "German",
+    "entries": 327378,
+    "sourceSha256": "e16ea346863a1d0bc9e0533f83015b3847ec8b0a065ad2620b76a19bb005b520",
+    "license": "CC BY-SA 4.0",
+    "definitionLanguage": "en",
+    "source": "https://kaikki.org/dictionary/German/",
+    "modifications": "Single words of at most 32 letters; senses combined, whitespace normalized, definitions limited to 4000 characters."
+  },
+  "fr": {
+    "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz",
+    "lastModified": "Fri, 30 Oct 2026 23:28:52 GMT",
+    "name": "French",
+    "entries": 363614,
+    "sourceSha256": "224fce45865bad43c4f43f11d0f6fc84e044ffda8407c549609639cfc7d38cc7",
+    "license": "CC BY-SA 4.0",
+    "definitionLanguage": "en",
+    "source": "https://kaikki.org/dictionary/French/",
+    "modifications": "Single words of at most 32 letters; senses combined, whitespace normalized, definitions limited to 4000 characters."
+  },
+  "pt": {
+    "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz",
+    "lastModified": "Fri, 30 Oct 2026 23:12:00 GMT",
+    "name": "Portuguese",
+    "entries": 405873,
+    "sourceSha256": "0db87ddd508032c4e986fe818826801c9b167b2ee4f8315763166f0fa4014480",
+    "license": "CC BY-SA 4.0",
+    "definitionLanguage": "en",
+    "source": "https://kaikki.org/dictionary/Portuguese/",
+    "modifications": "Single words of at most 32 letters; senses combined, whitespace normalized, definitions limited to 4000 characters."
+  },
+  "nl": {
+    "url": "https://kaikki.org/dictionary/Dutch/kaikki.org-dictionary-Dutch.jsonl.gz",
+    "lastModified": "Fri, 30 Oct 2026 23:04:32 GMT",
+    "name": "Dutch",
+    "entries": 124478,
+    "sourceSha256": "17499b37f390857aa36aa59cff7370d09158db15b3c09ee2dc9e8d7790c4eb4d",
+    "license": "CC BY-SA 4.0",
+    "definitionLanguage": "en",
+    "source": "https://kaikki.org/dictionary/Dutch/",
+    "modifications": "Single words of at most 32 letters; senses combined, whitespace normalized, definitions limited to 4000 characters."
+  },
+  "pl": {
+    "url": "https://kaikki.org/dictionary/Polish/kaikki.org-dictionary-Polish.jsonl.gz",
+    "lastModified": "Fri, 30 Oct 2026 23:38:49 GMT",
+    "name": "Polish",
+    "entries": 165598,
+    "sourceSha256": "c620e7fc1fe4287720cbb72939e5fa0e4cd95797c1719a5c480b16de5d959bd0",
+    "license": "CC BY-SA 4.0",
+    "definitionLanguage": "en",
+    "source": "https://kaikki.org/dictionary/Polish/",
+    "modifications": "Single words of at most 32 letters; senses combined, whitespace normalized, definitions limited to 4000 characters."
+  }
+}

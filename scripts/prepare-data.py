@@ -35,4 +35,6 @@ for lang,rows in [('en',en),('it',it)]:
  rows.sort(key=lambda r:r[0])
  with gzip.open(out/(lang+'.json.gz'),'wt',encoding='utf-8',compresslevel=9) as f:json.dump(rows,f,ensure_ascii=False,separators=(',',':'))
  print(lang,len(rows),(out/(lang+'.json.gz')).stat().st_size)
-(out/'manifest.json').write_text(json.dumps({'en':len(en),'it':len(it)}))
+manifest=json.loads((out/'manifest.json').read_text()) if (out/'manifest.json').exists() else {}
+manifest.update({'en':len(en),'it':len(it)})
+(out/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')

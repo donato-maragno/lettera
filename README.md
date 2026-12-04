@@ -1,6 +1,6 @@
 # Lettera
 
-A minimal Bauhaus-inspired bilingual word explorer. Run npm run dev, then visit http://127.0.0.1:5173. No installation or build is needed. Run npm test for matching and corpus checks.
+A minimal Bauhaus-inspired word explorer with eight dictionaries and 2,626,203 searchable entries. Run npm run dev, then visit http://127.0.0.1:5173. No installation or build is needed. Run npm test for matching and corpus checks.
 
 ## Search
 
@@ -14,11 +14,32 @@ A dedicated module Worker loads the f16 model when available and f32 otherwise. 
 
 WebLLM and Qwen3 use Apache 2.0 licenses. The vendored WebLLM license is in dist/vendor/WEBLLM-LICENSE.txt. Model: https://huggingface.co/Qwen/Qwen3-0.6B . Runtime: https://github.com/mlc-ai/web-llm . Vendored runtime source package: https://registry.npmjs.org/@mlc-ai/web-llm/-/web-llm-0.2.89.tgz .
 
+## Available dictionaries
+
+| Language | Entries | Definition language |
+| --- | ---: | --- |
+| English | 126,172 | English |
+| Italian | 361,525 | Italian |
+| Spanish | 751,565 | English |
+| German | 327,378 | English |
+| French | 363,614 | English |
+| Portuguese | 405,873 | English |
+| Dutch | 124,478 | English |
+| Polish | 165,598 | English |
+
+Only selected dictionaries download. Deselected corpora are released from the search worker. Matching folds accents and case while preserving each word's spelling and capitalization for display. German sharp s remains distinct from ss; ligatures and letters with strokes are not transliterated. Dictionary labels, full meaning views, source links, result counts, saved words and AI prompts identify the language. Non-Italian definitions are in English for consistent topic ranking.
+
 ## Dictionary provenance and licenses
 
 English: 126,172 entries from WordNet 3.0 (Copyright 2006 by Princeton University, license in dist/WORDNET-LICENSE.txt) and historical public-domain Webster's Unabridged Dictionary, via https://github.com/adambom/dictionary . Some language is dated.
 
 Italian: 361,525 entries including inflections from Wikizionario contributors, April 2024 extraction, via https://github.com/snizio/italian-wiktionary-parser . Text is available under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) and applicable Wiktionary terms. Attribution is available in the interface and definition dialogs. Wiki markup and examples were removed; descriptions are limited to 4,000 characters per entry. Adapted Italian dictionary data is distributed under CC BY-SA 4.0.
+
+Spanish, German, French, Portuguese, Dutch and Polish: English Wiktionary contributors, via the October 2026 Kaikki/Wiktextract extracts. Source text and derived compact dictionary assets are distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Language-specific sources: https://kaikki.org/dictionary/Spanish/ , https://kaikki.org/dictionary/German/ , https://kaikki.org/dictionary/French/ , https://kaikki.org/dictionary/Portuguese/ , https://kaikki.org/dictionary/Dutch/ , https://kaikki.org/dictionary/Polish/ . Entries include inflections. Senses are combined, whitespace normalized and descriptions limited to 4,000 characters; original headword case and spelling are retained. Individual result links lead to the relevant language section on English Wiktionary, where contributor history is available. The file dist/data/sources.json records original URLs, modification dates and source SHA-256 hashes.
+
+Extraction attribution: Tatu Ylonen. Wiktextract: Wiktionary as Machine-Readable Structured Data. LREC 2022, pp. 1317–1325.
+
+Rebuild the six additional corpora with python scripts/import-dictionaries.py. Pass language codes to rebuild selected corpora, for example python scripts/import-dictionaries.py es de fr. Download caches stay in ignored data-source/. Original English/Italian regeneration remains in scripts/prepare-data.py and preserves the other manifest counts.
 
 Research attribution: Cristiano Ciaccio, Alessio Miaschi and Felice Dell'Orletta. Evaluating Lexical Proficiency in Neural Language Models. ACL 2025. https://aclanthology.org/2025.acl-long.64/
 
